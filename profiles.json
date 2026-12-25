@@ -1342,8 +1342,10 @@
       "android": "Android 16",
       "oneui": null,
       "beta": null,
-      "verified": false,
-      "verifiedMethods": [],
+      "verified": true,
+      "verifiedMethods": [
+        "98260"
+      ],
       "methods": [
         "98260"
       ],
@@ -1353,7 +1355,7 @@
       "module": {
         "98260": "manager"
       },
-      "note": "Derived offline from A175FXXS5CZF1 firmware (ZTO, kernel 6.12.38-android16-5, same GKI family as the verified S26). Unverified: needs a device run.",
+      "note": "Verified on device 2026-12-25: Galaxy A17 SM-A175F (ZTO, A175FXXS5CZF1_OWO5CZE9) rooted via CVE-2026-98260; KernelSU v3.3.1 manager recognized the module. Derived offline from A175FXXS5CZF1 firmware (kernel 6.12.38-android16-5, same GKI family as the verified S26).",
       "tablet": false
     }
   ]
